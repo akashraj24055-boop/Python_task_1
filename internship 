@@ -1,0 +1,105 @@
+#SUM OF TWO NUMBER
+n1 = int ( input ("Enter a number 1 :"));
+n2 = int (input ("Enter a number 2 :"));
+sum = n1 + n2 ;
+
+print ("Sum of two numbers : ", sum );
+  
+
+
+       #ODD OR EVEN CHECK 
+
+
+n = int ( input ("Enter a number :"))
+
+if n %2== 0 :
+      print ("The given number is Even number " )
+else :
+      print ("The given number is Odd number ")
+
+
+
+
+               #FACTORIAL CALCULATION 
+
+
+n = int(input("Enter a number: "))
+
+fact = 1
+
+for i in range(1, num + 1):
+
+fact = fact * i
+
+print("The Factorial of the given number  =", fact)
+
+  
+             # FIBONACCI SEQUENCE 
+
+
+
+n = int(input("Enter number of number: "))
+
+a = 0
+b = 1
+
+for i in range(n):
+         print(a, end=" ")
+         a, b = b, a + b
+
+
+
+
+         # STRING REVERSE 
+ 
+    
+ String = input("Enter a string: ")
+
+ reverse = str[::-1]
+
+ print("Reversed string: ", reverse)
+
+
+
+         #PALINDROM CHECK
+ 
+ string = input (“Enter a string:”)
+ reverse= [::-1]
+
+If (string = reverse) 
+      Print (“palindrome “)
+else 
+      Print (“ Not a palindrome “)
+
+                             
+          #LEAP YEAR CHECK  
+
+
+year = int ( input (“Enter a year ”))
+
+If ( year % 2 == 0 and year % 100 != 0) or ( year %400 = 0 ) :
+
+    Print (“Leap year “)
+else : 
+    Print (“Not a leap year”)
+
+
+
+
+            #ARMSTRONG NUMBER 
+
+
+num = int(input("Enter a number: "))
+sum = 0
+temp = num
+
+while temp > 0:
+    digit = temp % 10
+    sum = sum + digit ** 3
+    temp = temp // 10
+
+if sum == num:
+    print("Armstrong Number")
+else:
+    print("Not Armstrong Number")
+
