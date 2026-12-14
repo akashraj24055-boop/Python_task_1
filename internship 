@@ -48,11 +48,8 @@ for i in range(n):
          a, b = b, a + b
 
 
-
-
          # STRING REVERSE 
- 
-    
+
  String = input("Enter a string: ")
 
  reverse = str[::-1]
